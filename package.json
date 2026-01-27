@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite dev --port 3001",
-    "build": "vite build",
+    "dev": "node init && vite dev --port 3001",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "test": "vitest run"
   },
@@ -23,10 +23,12 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "convex": "^1.31.3",
+    "dotenv": "^8.2.0",
     "lottie-react": "^2.4.1",
     "lucide-react": "^0.561.0",
     "motion": "^12.24.5",
     "nitro": "latest",
+    "node-fetch": "^3.3.2",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-toastify": "^11.0.5",
